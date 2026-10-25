@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git_backup_*/
+.venv/
+venv/
+data/
+output/pipeline_*/
+*.zip
+*.sh
+.vscode/
+.idea/
+.DS_Store

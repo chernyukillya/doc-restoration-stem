@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "input_dir": "data",
+  "output_dir": "output",
+  "save_intermediate": true,
+  "pipeline_1": {
+    "median_kernel": 3,
+    "clahe_grid_size": [8, 8],
+    "clahe_clip_limit": 2.5
+  },
+  "pipeline_2": {
+    "fft_cutoff": 35.0,
+    "fft_mode": "lowpass",
+    "morph_operation": "closing",
+    "morph_kernel": 3,
+    "sauvola_window": 15,
+    "sauvola_k": 0.2
+  }
+}
